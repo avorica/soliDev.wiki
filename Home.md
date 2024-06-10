@@ -7,6 +7,7 @@
 *SoliDev's Main Mission is to serve the Roblox Community with Affordable ModMail Hosting for all.*
 
 ## [Support Server and Ordering](https://discord.gg/Uwu6rZGSyw)
+## [View Commands and Configurations](https://github.com/avorica/soliDev/wiki/Functions)
 
 # Pricing
 
