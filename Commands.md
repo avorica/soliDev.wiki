@@ -1,0 +1,36 @@
+Sure, here is the complete list of commands formatted with Markdown for better readability, including the new command:
+
+```markdown
+# Modmail Commands
+
+- `[1] ?selfcontact` - Creates a thread with yourself.
+- `[2] ?contact` - Create a thread with a specified member.
+- `[2] ?logs` - Get previous Modmail thread logs of a member.
+- `[2] ?repair` - Repair a thread broken by Discord.
+- `[2] ?snippet` - Create pre-defined messages for use in threads.
+- `[3] ?block` - Block a user or role from using Modmail.
+- `[3] ?blocked` - Retrieve a list of blocked users.
+- `[3] ?unblock` - Unblock a user from using Modmail.
+- `[4] ?disable` - Disable partial or full Modmail thread functions.
+- `[4] ?enable` - Re-enables DM functionalities of Modmail.
+- `[4] ?isenable` - Check if the DM functionalities of Modmail is enabled.
+- `[5] ?setup` - Sets up a server for Modmail.
+
+- `[1] ?about` - Shows information about this bot.
+- `[1] ?changelog` - Shows the changelog of the Modmail.
+- `[1] ?help` - Shows this help message.
+- `[1] ?sponsors` - Shows the sponsors of this project.
+- `[3] ?alias` - Create shortcuts to bot commands.
+- `[4] ?activity` - Set an activity status for the bot.
+- `[4] ?mention` - Change what the bot mentions at the start of each thread.
+- `[4] ?ping` - Pong! Returns your websocket latency.
+- `[4] ?prefix` - Change the prefix of the bot.
+- `[4] ?status` - Set a status for the bot.
+- `[5] ?autotrigger` - Automatically trigger alias-like commands based on a certain keyword in the user's initial message.
+- `[5] ?config` - Modify changeable configuration variables for this bot.
+- `[5] ?debug` - Shows the recent application logs of the bot.
+- `[5] ?oauth` - Commands relating to logviewer OAuth2 login authentication.
+- `[5] ?permissions` - Set the permissions for Modmail commands.
+- `[5] ?update` - Update Modmail.
+- `[5] ?plugins` - Manage plugins for Modmail.
+```
