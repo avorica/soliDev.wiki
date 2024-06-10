@@ -36,3 +36,11 @@ which translates to: Permission Needed: 1 - Command is ?soli - Function Messages
 - `[5] ?permissions` - Set the permissions for Modmail commands.
 - `[5] ?update` - Update Modmail.
 - `[5] ?plugins` - Manage plugins for Modmail.
+
+# Permission Levels
+
+- `Owner [5]`: Absolute control over the bot.
+- `Administrator [4]`: Administrative powers such as setting activities.
+- `Moderator [3]`: Ability to block users and perform administrative tasks.
+- `Supporter [2]`: Access to core Modmail supporting functions.
+- `Regular [1]`: Basic interactions such as help and about.
