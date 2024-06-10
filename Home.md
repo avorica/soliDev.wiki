@@ -8,13 +8,9 @@
 
 # Pricing
 
+![image](https://github.com/avorica/soliDev/assets/68142371/d433a441-a784-44a5-ae60-df9bfb90973a)
+
 *Subject to change at any time*
-
-
-he home of CHEAP Modmail Hosting
-:arrowright: Launched on 10th of June, 2024
-
-SoliDev's Main Mission is to serve the Roblox Community with Affordable ModMail Hosting for all.
 
 
 ## Add-ons
