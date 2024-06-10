@@ -44,3 +44,21 @@ which translates to: Permission Needed: 1 - Command is ?soli - Function Messages
 - `Moderator [3]`: Ability to block users and perform administrative tasks.
 - `Supporter [2]`: Access to core Modmail supporting functions.
 - `Regular [1]`: Basic interactions such as help and about.
+
+# [5] Configuration Keys
+
+`account_age`
+`alert_on_mention`
+`anon_avatar_url`
+`anon_reply_without_command`
+`anon_tag`
+`anon_username`
+`anonymous_snippets`
+`blocked_emoji`
+`close_emoji`
+`close_on_leave`
+`close_on_leave_reason`
+`confirm_thread_creation`
+`confirm_thread_creation_accept`
+`confirm_thread_creation_deny`
+`confirm_thread_creation_title
