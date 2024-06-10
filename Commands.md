@@ -1,6 +1,5 @@
 Sure, here is the complete list of commands formatted with Markdown for better readability, including the new command:
 
-```markdown
 # Modmail Commands
 
 - `[1] ?selfcontact` - Creates a thread with yourself.
@@ -33,4 +32,3 @@ Sure, here is the complete list of commands formatted with Markdown for better r
 - `[5] ?permissions` - Set the permissions for Modmail commands.
 - `[5] ?update` - Update Modmail.
 - `[5] ?plugins` - Manage plugins for Modmail.
-```
