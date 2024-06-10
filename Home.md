@@ -1,6 +1,4 @@
-#  
-***
-Welcome to SoliDev - The home of CHEAP Modmail Hosting
+###Welcome to SoliDev - The home of CHEAP Modmail Hosting
 
 ***SoliDev** is a fully customisable Discord Modmail Hosting service for your discord server that features a cheap, easy to use setup for your servers.*
 
@@ -8,12 +6,17 @@ Welcome to SoliDev - The home of CHEAP Modmail Hosting
 
 *SoliDev's Main Mission is to serve the Roblox Community with Affordable ModMail Hosting for all.*
 
+
+***
+
+
 # Pricing
 
 ![image](https://github.com/avorica/soliDev/assets/68142371/d433a441-a784-44a5-ae60-df9bfb90973a)
 
 `Subject to change at any time, All prices for currency are in AUD.`
 
+***
 
 ## Add-ons
 
