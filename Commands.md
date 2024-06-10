@@ -1,4 +1,8 @@
-Sure, here is the complete list of commands formatted with Markdown for better readability, including the new command:
+Commands listed here are shown as [permission level] ?command - function of said command. For example:
+
+`[1] ?soli` - Messages soli with a cute new message
+
+which translates to: Permission Needed: 1 - Command is ?soli - Function Messages soli with a cute new message
 
 # Modmail Commands
 
