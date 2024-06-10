@@ -6,6 +6,7 @@
 
 *SoliDev's Main Mission is to serve the Roblox Community with Affordable ModMail Hosting for all.*
 
+<iframe src="https://discord.com/widget?id=1249266277684350986&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
 
 ***
 
