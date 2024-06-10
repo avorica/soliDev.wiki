@@ -10,7 +10,7 @@
 
 ![image](https://github.com/avorica/soliDev/assets/68142371/d433a441-a784-44a5-ae60-df9bfb90973a)
 
-*Subject to change at any time*
+`Subject to change at any time, All prices for currency are in AUD.`
 
 
 ## Add-ons
